@@ -1,3 +1,4 @@
+//creating classes, and create objects by colling constructor fuction using new keword
 class Product {
     constructor(name, price) {
         this.name = name;
@@ -23,3 +24,27 @@ const product4 = new Product()
 
 product1.displaySalesTotal()
 
+
+//How to iterate a set, there are multiple way you can iterate over set
+
+const mySet = new Set([2, 4, 9, 5])
+//using for of loop
+for (set of mySet) {
+    console.log(set)
+}
+
+//using values
+for (value of mySet.values()) {
+    console.log(value)
+}
+
+// iterate with forEach()
+
+mySet.forEach(value => {
+    console.log(value)
+})
+
+//iterate with entries
+for (let [key, value] of mySet.entries()) {
+    console.log(key, value)
+}
